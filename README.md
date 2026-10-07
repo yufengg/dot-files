@@ -21,6 +21,9 @@ Copied from http://fgimian.github.io/blog/2014/04/20/better-python-version-and-e
 
 pyenv docs: https://github.com/pyenv/pyenv#homebrew-in-macos
 
+Homebrew installation: https://brew.sh/
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
 #### MAC
 
     brew install pyenv

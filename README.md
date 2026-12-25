@@ -120,12 +120,15 @@ For just mapping ctrl+hjkl to vim arrows, this does the trick:
 https://ke-complex-modifications.pqrs.org/?rule=json%2Fctrl_plus_hjkl_to_arrow_keys.json
 
 ## LinearMouse
+
+    brew install --cask linearmouse
+
 * Set up some OSX desktop swiping movements. Can combo right-click with scroll, middle-click with scroll, even fwd button with scroll, to map to things like swipe between desktops.
 * Recommend using right-left click and left-right click to switch browser tabs (via opt+cmd+arrow).
 
 https://linearmouse.app/en/
-    
-    brew install --cask linearmouse
+
+https://github.com/linearmouse/linearmouse
 
 ## Logitech mouse configs
 Has settings for sensitivity and remapping left and right scroll to nav screens on OSX, and to map the middle thumb to mission control, and swaps back and forward thumb buttons

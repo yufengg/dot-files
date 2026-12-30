@@ -12,7 +12,14 @@ https://hackercodex.com/guide/mac-osx-mavericks-10.9-configuration/
 
 https://hackercodex.com/guide/python-development-environment-on-mac-osx/
 
-## Layering in pyenv for Python 3 environment management
+## uv for Python env management
+Install: https://docs.astral.sh/uv/getting-started/installation/#homebrew
+
+    brew install uv
+
+Usage guide: https://docs.astral.sh/uv/getting-started/features/
+
+## pyenv for Python 3 environment management
 This was especially useful for doing Anaconda and pip together, as pyenv was able to manage the whole thing from the top. In particular, having the environments triggered automatically based on what directory I was in, was great. 
 
 Copied from http://fgimian.github.io/blog/2014/04/20/better-python-version-and-environment-management-with-pyenv/
